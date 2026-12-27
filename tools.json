@@ -1,0 +1,182 @@
+[
+ {
+  "name": "Pages from words",
+  "unit": "pages",
+  "fields": [
+   {
+    "label": "Words",
+    "default": 6500.0
+   },
+   {
+    "label": "Words per page",
+    "default": 450.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Slides needed",
+  "unit": "slides",
+  "fields": [
+   {
+    "label": "Minutes",
+    "default": 18.0
+   },
+   {
+    "label": "Minutes per slide",
+    "default": 1.5
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Reading time",
+  "unit": "minutes",
+  "fields": [
+   {
+    "label": "Words",
+    "default": 4200.0
+   },
+   {
+    "label": "Words per minute",
+    "default": 200.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Table cells",
+  "unit": "cells",
+  "fields": [
+   {
+    "label": "Rows",
+    "default": 24.0
+   },
+   {
+    "label": "Columns",
+    "default": 6.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Chart data points",
+  "unit": "points",
+  "fields": [
+   {
+    "label": "Series",
+    "default": 4.0
+   },
+   {
+    "label": "Points each",
+    "default": 12.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Image budget",
+  "unit": "MB",
+  "fields": [
+   {
+    "label": "Images",
+    "default": 16.0
+   },
+   {
+    "label": "MB each",
+    "default": 0.35
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Appendix share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Appendix pages",
+    "default": 6.0
+   },
+   {
+    "label": "Total pages",
+    "default": 30.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Review passes",
+  "unit": "passes",
+  "fields": [
+   {
+    "label": "Reviewers",
+    "default": 3.0
+   },
+   {
+    "label": "Rounds each",
+    "default": 2.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Export sizes",
+  "unit": "MB",
+  "fields": [
+   {
+    "label": "Pages",
+    "default": 28.0
+   },
+   {
+    "label": "MB per page",
+    "default": 0.22
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Heading depth score",
+  "unit": "/100",
+  "fields": [
+   {
+    "label": "Headings",
+    "default": 42.0
+   },
+   {
+    "label": "Pages",
+    "default": 14.0
+   }
+  ],
+  "expr": "a/b*10"
+ },
+ {
+  "name": "Caption words",
+  "unit": "words",
+  "fields": [
+   {
+    "label": "Figures",
+    "default": 12.0
+   },
+   {
+    "label": "Words each",
+    "default": 18.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Finish checklist",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Checks done",
+    "default": 26.0
+   },
+   {
+    "label": "Checks total",
+    "default": 30.0
+   }
+  ],
+  "expr": "a/b*100"
+ }
+]
